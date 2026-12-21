@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boris Roussel portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a senior gameplay programmer working in Unity and moving to Unreal Engine 5. It presents shipped and in-development games as a numbered project list with roles, team sizes, tech tags and video links, plus key figures, skills, experience and contact links. Dark game-developer portfolio, similar to a GitHub Pages dev showcase.">
+<meta name="description" content="Boris Roussel – Senior Gameplay Programmer (Unity, moving to Unreal Engine 5 / C++). Gameplay, AI, multiplayer and optimization.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1013;--bg2:#15181d;--line:#262a31;--ink:#eef0f3;--mute:#9aa1ad;--acc:#3ee6b0;--acc2:#7c8cff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.btn.p{background:var(--acc);color:#06231a;border-color:var(--acc)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+nav .me{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:10px 12px;text-decoration:none;color:var(--mute);border-radius:6px}
+nav ul a:hover{color:var(--ink);background:var(--bg2)}
+</style>
+<nav><div class="wrap">
+  <a class="me" href="#top">Boris Roussel</a>
+  <ul>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#more">More work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="cv-boris-roussel.pdf">CV</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{padding-block:clamp(40px,7vw,96px) clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{color:var(--acc);font-weight:600;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,5.4vw,64px)}
+.hero p.lead{color:var(--mute);font-size:18px;max-width:34em;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.scene{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+<header id="top" class="wrap hero">
+  <div>
+    <p class="role">Senior Gameplay Programmer · Unity → Unreal Engine 5</p>
+    <h1>I build gameplay systems that make it to players.</h1>
+    <p class="lead">Enemy AI, bosses, procedural rooms and multiplayer in Unity, a project I led to release on Steam, and a GPU-tight eye for performance. Now moving to Unreal Engine 5 and C++.</p>
+    <div class="cta">
+      <a class="btn p" href="#projects">See projects</a>
+      <a class="btn" href="cv-boris-roussel.pdf">Download CV</a>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 600 420" role="img" aria-label="Illustration of a game scene: a character jumping between platforms toward a boss under a night sky">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14203a"/><stop offset="1" stop-color="#1d3b4a"/></linearGradient>
+      <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ee6b0" stop-opacity=".55"/><stop offset="1" stop-color="#3ee6b0" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="600" height="420" fill="url(#sky)"/>
+    <circle cx="470" cy="90" r="46" fill="#e9f1ff" opacity=".9"/>
+    <circle cx="452" cy="80" r="46" fill="#14203a" opacity=".35"/>
+    <path d="M0 300 C80 250 140 270 210 240 S360 200 430 230 S560 210 600 200 V420 H0Z" fill="#1f4a55" opacity=".7"/>
+    <path d="M0 340 C100 300 180 320 260 300 S420 280 600 290 V420 H0Z" fill="#183a44"/>
+    <g fill="#0f2a32"><rect x="40" y="300" width="130" height="18" rx="4"/><rect x="230" y="250" width="110" height="18" rx="4"/><rect x="400" y="300" width="160" height="18" rx="4"/></g>
+    <g fill="#3ee6b0" opacity=".9"><rect x="40" y="300" width="130" height="3"/><rect x="230" y="250" width="110" height="3"/><rect x="400" y="300" width="160" height="3"/></g>
+    <path d="M118 296 Q190 170 262 244" fill="none" stroke="#e9f1ff" stroke-width="2" stroke-dasharray="5 6" opacity=".6"/>
+    <g transform="translate(176 196)">
+      <ellipse cx="0" cy="58" rx="16" ry="4" fill="#000" opacity=".25"/>
+      <rect x="-11" y="0" width="22" height="30" rx="7" fill="#e9f1ff"/>
+      <rect x="-11" y="12" width="22" height="18" rx="5" fill="#7c8cff"/>
+      <circle cx="0" cy="-10" r="11" fill="#e9f1ff"/>
+      <rect x="-2" y="-14" width="11" height="5" rx="2" fill="#0e1013"/>
+      <path d="M-8 30 l-6 14 M8 30 l10 10" stroke="#e9f1ff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M10 6 l16 -8" stroke="#e9f1ff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="30" cy="-10" r="4" fill="#3ee6b0"/>
+    </g>
+    <path d="M206 186 L380 228" stroke="#3ee6b0" stroke-width="3" opacity=".8"/>
+    <g transform="translate(480 226)">
+      <ellipse cx="0" cy="74" rx="52" ry="6" fill="#000" opacity=".3"/>
+      <path d="M-46 72 C-56 20 -34 -26 0 -30 C34 -26 56 20 46 72Z" fill="#2a1d3d"/>
+      <path d="M-46 72 C-56 20 -34 -26 0 -30 C-10 0 -14 40 -6 72Z" fill="#3b2a55"/>
+      <circle cx="-14" cy="4" r="8" fill="#ff6b6b"/><circle cx="14" cy="4" r="8" fill="#ff6b6b"/>
+      <path d="M-20 30 Q0 44 20 30" stroke="#ff6b6b" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M-30 -20 L-44 -48 L-18 -28Z M30 -20 L44 -48 L18 -28Z" fill="#3b2a55"/>
+    </g>
+    <rect x="380" y="140" width="200" height="10" rx="5" fill="#0e1013" opacity=".7"/>
+    <rect x="382" y="142" width="120" height="6" rx="3" fill="#ff6b6b"/>
+    <rect x="0" y="340" width="600" height="80" fill="url(#glow)" opacity=".25"/>
+  </svg>
+</header>
+
+<style>
+.stats{border-block:1px solid var(--line);background:var(--bg2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-block:28px}
+.stat b{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:clamp(30px,4vw,44px);color:var(--acc);line-height:1}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats" aria-label="Key figures"><div class="wrap">
+  <div class="stat"><b>Steam</b><span>Nanny's Journey, led to release</span></div>
+  <div class="stat"><b>3M+</b><span>players on a mobile games hub</span></div>
+  <div class="stat"><b>+60%</b><span>GPU performance on an MMO client</span></div>
+  <div class="stat"><b>2017</b><span>shipping code professionally</span></div>
+</div></section>
+
+<style>
+#projects{padding-block:clamp(48px,7vw,96px)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.sh h2{font-size:clamp(32px,4vw,48px)}
+.sh p{color:var(--mute);margin:0;max-width:32em}
+.proj{display:grid;grid-template-columns:80px minmax(0,1.2fr) minmax(0,1fr);gap:24px 32px;padding-block:36px;border-top:1px solid var(--line)}
+.proj .n{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:40px;color:var(--line);font-weight:700;line-height:1}
+.eng{font-size:14px;color:var(--acc);font-weight:600}
+.proj h3{font-size:clamp(26px,3vw,34px);margin:6px 0 8px}
+.meta{color:var(--mute);font-size:15px;margin:0 0 12px}
+.st{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);margin-left:6px;vertical-align:middle;color:var(--ink)}
+.st.live{border-color:var(--acc);color:var(--acc)}
+.proj p.d{margin:0 0 16px;max-width:38em}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 10px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);color:#cdd2da}
+.media{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line);text-decoration:none;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media .ph{position:absolute;inset:0 0 44px;display:grid;place-items:center;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;font-size:clamp(22px,3vw,30px);color:#fff;text-align:center;padding:16px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.media .play{position:absolute;left:16px;bottom:16px;background:rgba(0,0,0,.65);color:#fff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:99px}
+.media:hover{border-color:var(--acc)}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}.proj .n{font-size:28px}}
+</style>
+<section id="projects" class="wrap">
+  <div class="sh">
+    <h2>Selected projects</h2>
+    <p>Some professional work is under NDA: I show what I can and am happy to talk through the rest in an interview.</p>
+  </div>
+  <div id="plist"></div>
+</section>
+
+<style>
+#more{padding-block:clamp(40px,6vw,80px);background:var(--bg2);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;text-decoration:none;padding:0 0 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+.card .media{border:0;border-radius:0}
+.card h3{font-size:20px;padding-inline:16px}.card .media .ph{font-size:20px}
+.card p{margin:0;padding-inline:16px;color:var(--mute);font-size:15px}
+.card .eng{padding-inline:16px}
+a.card:hover{border-color:var(--acc)}
+</style>
+<section id="more"><div class="wrap">
+  <div class="sh"><h2>More work</h2><p>Mobile games, prototypes, game jams and interactive projects from Dev-id and Pixsails.</p></div>
+  <div class="grid" id="mlist"></div>
+</div></section>
+
+<style>
+#about{padding-block:clamp(48px,7vw,96px)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.ab h2{font-size:clamp(32px,4vw,48px);margin-bottom:20px}
+.ab p{color:#cdd2da;max-width:36em}
+.skills{display:grid;gap:18px;margin-top:24px}
+.skills h3{font-size:16px;color:var(--mute);font-family:Inter;font-weight:600;margin-bottom:8px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl b{display:block;font-size:17px}
+.tl span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.ab{grid-template-columns:1fr}}
+</style>
+<section id="about" class="wrap ab">
+  <div>
+    <h2>About</h2>
+    <p>I'm a gameplay programmer based in the south of France. I've written Unity code professionally since 2017, freelance at first, then as a senior gameplay programmer on games shipped to Steam and to millions of mobile players.</p>
+    <p>I like owning a feature end to end: the system architecture, the feel in the player's hands, the profiling pass that keeps it fast, and the review that keeps the codebase healthy for the rest of the team. I also run Rising Out, my small independent studio, on my own time.</p>
+    <p>Throughout 2026 I've been moving to Unreal Engine 5 and C++: Gameplay Ability System, StateTree AI and Perforce on a personal action game.</p>
+    <div class="skills" id="skills"></div>
+  </div>
+  <div>
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li><b>Senior Gameplay Programmer · Lead technique</b><span>Game-id (Dev-id group), Marseille · 2026 – now</span></li>
+      <li><b>Founder / Gameplay Programmer</b><span>Rising Out, independent studio · 2024 – now</span></li>
+      <li><b>Senior Gameplay Programmer</b><span>Dev-id x Pixsails, Marseille · 2020 – 2024</span></li>
+      <li><b>Unity / Mobile Developer, freelance</b><span>Dev-id, Marseille · 2017 – 2020</span></li>
+      <li><b>Epitech, Master's level (Bac+5)</b><span>Paris · 2016 – 2021 · year abroad at Griffith College, Dublin (2019)</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--acc);color:#06231a}
+#contact .wrap{padding-block:clamp(48px,7vw,88px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+#contact h2{font-size:clamp(34px,4.6vw,56px)}
+#contact p{margin:12px 0 0;font-size:18px}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;gap:12px;min-height:52px;align-items:center;padding:0 18px;border-radius:10px;background:#06231a;color:#eef0f3;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.links a span{color:var(--acc);font-weight:500;font-size:14px}
+footer{padding-block:24px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk gameplay.</h2>
+    <p>Open to gameplay programmer roles in France (Lyon, Paris, Bordeaux, Montpellier…) and remote.</p>
+  </div>
+  <div class="links">
+    <a href="mailto:broussel.work@gmail.com">broussel.work@gmail.com <span>Email</span></a>
+    <a href="https://www.linkedin.com/in/boris-roussel-b7a293139">linkedin.com/in/boris-roussel <span>LinkedIn</span></a>
+    <a href="cv-boris-roussel.pdf">CV (PDF) <span>Download</span></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Boris Roussel</span><span>Built with HTML &amp; CSS · hosted on GitHub Pages</span></div></footer>
+
+<script>
+{
+const yt=id=>"https://www.youtube.com/watch?v="+id;
+const thumb=id=>"https://img.youtube.com/vi/"+id+"/hqdefault.jpg";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const projects=[
+ {eng:"Unity · Netcode for GameObjects",title:"Internal game: procedural rooms",status:"In development",role:"Senior Gameplay Programmer · team of 8 · Game-id",
+  d:"Reworked the enemy AI to make mobs smarter (NavMesh, behaviours), built a boss from scratch (behaviour and combat logic), and worked on procedurally assembled rooms with randomised enemies, plus VFX and shaders. Networked with Netcode for GameObjects.",
+  tags:["Enemy AI","NavMesh","Boss design","Procedural rooms","Multiplayer","VFX / Shaders"],c:["#1d3b4a","#2a1d3d"],media:null,soon:"Video coming soon"},
+ {eng:"Unity · MMO · The Sandbox x Dev-id",title:"Pioneers",status:"",role:"Client architect · around 90% of the client",
+  d:"Designed the client-side architecture of an MMO built with The Sandbox and Dev-id, and handled most of the client: multiplayer integration, the full gameplay loop and the UI. WebSocket + Protobuf networking, chunked terrain streaming with Addressables, and a rendering pass worth +60% GPU performance.",
+  tags:["Client architecture","WebSocket","Protobuf","Addressables","GPU optimization","UI"],c:["#0f3b3a","#173a5e"],media:"KjRx-u5z984"},
+ {eng:"Unity · PC",title:"Nanny's Journey",status:"Released on Steam",live:1,role:"Project lead · team of 3 · Dev-id x Pixsails",
+  d:"A demanding precision platformer where you climb with the Devil's Tail and collect ghost bonuses. I led the project: game design, programming, art direction and the Steam release, then live support with progression, leaderboards and player settings.",
+  tags:["Platformer","Game feel","Progression","Leaderboards","Steam publishing"],c:["#3a1d2e","#5a3a1d"],link:"https://video.fastly.steamstatic.com/store_trailers/257001772/movie480_vp9.webm",linkLabel:"Watch the trailer"},
+ {eng:"Unity · Netcode for GameObjects",title:"Casual multiplayer game",status:"",role:"Programmer, code review & Steam release · team of 4 incl. 2 juniors · Game-id",
+  d:"Game design in two weeks, then three months of development. I reviewed and merged the team's code, worked alongside two junior developers and ran the Steam side end to end: store page, updates and build validation.",
+  tags:["Multiplayer","Code review","Merges","Steam publishing"],c:["#1d2f5a","#1d4a3a"],media:null,soon:"Video coming soon"},
+ {eng:"Unreal Engine 5 · C++",title:"Personal action game",status:"In progress",role:"Solo programmer · Rising Out",
+  d:"My Unreal Engine 5 learning ground: a top-down action game built in C++ and Blueprint, with abilities on the Gameplay Ability System, enemy AI in StateTree written in C++, and Perforce for version control.",
+  tags:["UE5","C++","Gameplay Ability System","StateTree","Perforce"],c:["#2a2a3d","#1d3b4a"],media:null,soon:"Work in progress"},
+ {eng:"Unity · Action-adventure",title:"The Last Call: Prologue",status:"",role:"Dev-id x Pixsails",
+  d:"A post-apocalyptic action-adventure: you play Seven, a child who survived the great cataclysm and must find a way back to sea to purify the world.",
+  tags:["Action-adventure","Unity"],c:["#3d2a1d","#1d3a3d"],media:"y27lPh0dMAk"}
+];
+
+const more=[
+ {t:"Octo games hub",e:"Unity · iOS & Android",d:"Integrated a library of casual games into one app with over 3 million players.",v:"cYDwdOnuEDA",c:["#173a5e","#0f3b3a"]},
+ {t:"Card Island",e:"Unity",d:"Unity game project, video available.",v:"Hp6jpgzuUlk",c:["#3a1d2e","#1d2f5a"]},
+ {t:"Pastry Simulator",e:"Multiplayer co-op prototype",d:"Run and grow a bakery with other players.",v:null,c:["#5a3a1d","#3a1d2e"]},
+ {t:"Sandrift",e:"Unity · iOS & Android",d:"Mobile precision game: a Viking who must reach the next map untouched.",v:"ckDCNNdLN4c",c:["#5a4a1d","#1d3b4a"]},
+ {t:"Loppy Fish",e:"Unity · Mobile",d:"Relaxed vertical runner toward the ocean surface.",v:"GNm8hZgqCwU",c:["#0f3b3a","#173a5e"]},
+ {t:"Jardin des Devs",e:"Unity · Mobile & AR",d:"Dev-id's first game: run a studio where developers are plants.",v:"K2k-Lz-boLs",c:["#1d4a2a","#2a3a1d"]},
+ {t:"Poule",e:"Multiplayer prototype",d:"Asymmetric party game: one farmer against a flock of chickens.",v:null,c:["#5a4a1d","#3d2a1d"]},
+ {t:"BugFactory",e:"Unity · Internal tool",d:"Developer assessment platform: timed exercises, live metrics dashboard.",v:"EJDGHRSq-cs",c:["#2a2a3d","#1d2f5a"]}
+];
+
+const media=(m,title,label)=>{
+  const bg=`--c1:${m.c[0]};--c2:${m.c[1]}`;
+  const img=m.v?`<img src="${thumb(m.v)}" alt="" loading="lazy" onerror="this.remove()">`:"";
+  const href=m.v?yt(m.v):m.link;
+  const inner=`<span class="ph">${esc(title)}</span>${img}${href?`<span class="play">▶ ${esc(label||"Watch video")}</span>`:(m.soon?`<span class="play">${esc(m.soon)}</span>`:"")}`;
+  return href?`<a class="media" style="${bg}" href="${href}">${inner}</a>`:`<div class="media" style="${bg}">${inner}</div>`;
+};
+
+document.getElementById("plist").innerHTML=projects.map((p,i)=>`
+<article class="proj">
+  <div class="n">${String(i+1).padStart(2,"0")}</div>
+  <div>
+    <div class="eng">${esc(p.eng)}</div>
+    <h3>${esc(p.title)}${p.status?`<span class="st${p.live?" live":""}">${esc(p.status)}</span>`:""}</h3>
+    <p class="meta">${esc(p.role)}</p>
+    <p class="d">${esc(p.d)}</p>
+    <ul class="tags">${p.tags.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
+  </div>
+  ${media({v:p.media,c:p.c,link:p.link,soon:p.soon},p.title,p.linkLabel)}
+</article>`).join("");
+
+document.getElementById("mlist").innerHTML=more.map(m=>{
+  const body=`${media({v:m.v,c:m.c,soon:m.v?null:"Prototype"},m.t)}<div class="eng">${esc(m.e)}</div><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p>`;
+  return `<div class="card">${body}</div>`;
+}).join("");
+
+const skills=[
+ ["Engines & languages",["Unity (expert)","C#","Unreal Engine 5","C++","Blueprint","GAS","StateTree"]],
+ ["Gameplay",["3C","Enemy AI","Bosses","Procedural generation","UI","Progression"]],
+ ["Multiplayer",["Netcode for GameObjects","WebSocket","Protobuf","Firebase"]],
+ ["Performance & tools",["CPU / GPU profiling","Batching","Culling","Addressables","Shader Graph","VFX","Steamworks","Git","Plastic SCM","Perforce"]]
+];
+document.getElementById("skills").innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul class="tags">${l.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`).join("");
+}
+</script>
+</body>
+</html>
